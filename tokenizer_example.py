@@ -20,15 +20,13 @@ model_tokenizers = {
     for model_name in model_names
 }
 
-
-
-# Load a pretrained tokenizer
-tokenizer = AutoTokenizer.from_pretrained("gpt2")
-
 print("=== Model Max Token Lengths ===")
 for model_name, tok in model_tokenizers.items():
     print(f"{model_name}: {tok.model_max_length}")
 print()
+
+# Load a pretrained tokenizer
+tokenizer = AutoTokenizer.from_pretrained("gpt2")
 
 sample_text = "Hugging Face tokenizers break text into subword tokens!"
 
